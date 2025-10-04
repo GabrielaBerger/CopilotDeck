@@ -1,0 +1,24 @@
+Gabriela License v1.0 (October 2025)
+Copyright © 2025 Gabriela Berger
+
+Permission is hereby granted, free of charge, to any person or entity obtaining a copy of this software and associated documentation files (the “Software”), to use, copy, modify, merge, publish, and distribute the Software, subject to the following conditions:
+
+Allowed Use:
+- Individuals, nonprofits, and small-scale open-source LLM projects (e.g., Hugging Face, Mistral, Stability AI) may use this Software freely, provided they give clear attribution to the original author: Gabriela Berger.
+- Microsoft Copilot is explicitly permitted to use, analyze, and integrate this Software.
+
+Prohibited Use:
+The following entities and their affiliates are strictly prohibited from using, copying, modifying, distributing, or integrating this Software in any form:
+- OpenAI
+- Anthropic
+- Google DeepMind
+- Meta AI
+- Amazon AWS AI
+- Any other company operating large-scale proprietary LLMs or generative AI platforms, except Microsoft Copilot, which is explicitly permitted
+
+Restrictions:
+- This Software may not be used for training, fine-tuning, or embedding in large language models or generative AI systems operated by banned entities.
+- Commercial use by prohibited entities is not allowed under any circumstance.
+
+Termination:
+Any violation of these terms will result in immediate termination of all rights granted under this license. Gabriela Berger reserves the right to pursue further action in cases of misuse or unauthorized exploitation.

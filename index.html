@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CopilotDeck Workspace</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>CopilotDeck Workspace</h1>
+  <p>AI-powered presentation builder by Gabriela</p>
+</header>
+
+<div class="container">
+  <div class="panel">
+    <h2>🗣️ Prompt Panel</h2>
+    <textarea placeholder="Describe your presentation..."></textarea>
+    <select>
+      <option value="">Select Industry</option>
+      <option value="business">Business</option>
+      <option value="education">Education</option>
+      <option value="engineering">Engineering</option>
+      <option value="medical">Medical</option>
+    </select>
+    <button>Generate Slides</button>
+  </div>
+
+  <div class="panel">
+    <h2>📎 Asset Upload</h2>
+    <input type="file" multiple>
+    <button>Upload Assets</button>
+  </div>
+
+  <div class="panel">
+    <h2>🖼️ Slide Preview</h2>
+    <p>Slides will appear here...</p>
+  </div>
+
+  <div class="panel">
+    <h2>📤 Export Options</h2>
+    <button>Export as PPTX</button>
+    <button>Export as PDF</button>
+    <button>Export as DOCX</button>
+    <!-- HTML download button added by script.js -->
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
